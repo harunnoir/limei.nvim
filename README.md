@@ -17,7 +17,10 @@ that remains readable and comfortable after ten hours.
 
 ### Editor
 
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/5c347c45-822a-4839-a393-1c9748e5e780" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/034fc7b5-6f79-4fe7-b30a-cab0d6537c60" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/cf46a9fa-992c-4a01-b88b-d2412b7dc091" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a0579300-ca02-4747-9cc1-ab3433b5e030" />
+
 
 <!--
 ### Explorer
