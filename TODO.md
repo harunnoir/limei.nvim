@@ -1,0 +1,6 @@
+- [ ] Add pink version of Limei
+- [ ] Reduce usage of the yellow color
+- [ ] Make the fg more comfortable cause i get the feeling of not it being enough and it's kinda shiny a little bit
+- [ ] Add another blue variant 
+- [ ] For puncutations like ,.-> etc.. you shoudn't use yellow for it or any shiny color that takes too much attention.
+- [ ] The colorscheme should let you feel comfortable and nothingness and doesn't focus on some color.. it simply shouldn't have that sort of personality most of colorschemes trying to have by using too much of some color.
